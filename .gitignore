@@ -1,0 +1,27 @@
+# Node.js dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+
+# Terraform state
+infra/terraform.tfstate
+infra/terraform.tfstate.backup
+infra/.terraform/
+
+# Terraform plan outputs
+*.tfplan
+
+# AWS credentials
+.aws/
+
+# MacOS
+.DS_Store
+
+# VS Code
+.vscode/
